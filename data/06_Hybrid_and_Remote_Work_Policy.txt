@@ -1,0 +1,75 @@
+NovaTech Solutions — Hybrid & Remote Work Policy
+Document ID: HR-POL-006 | Version: 2.0 | Effective: 1 December 2026 | Owner: People Operations
+========================================================================================
+
+1. Purpose and operating model
+------------------------------
+
+NovaTech Solutions uses a hybrid work model to support collaboration, focused work and customer delivery. Eligible teams may work remotely up to two days per week, while the default in-office collaboration days are Tuesday, Wednesday and Thursday. The model is intended to create predictable opportunities for planning, design discussions, onboarding and team connection without requiring every task to be completed from an office. A team's operating needs may differ, so the manager is responsible for explaining the agreed schedule and ensuring that employees understand when in-person attendance is required.
+
+This policy applies to employees whose roles and employment arrangements permit hybrid work. Some roles require regular on-site presence because of equipment, customer operations, physical records or other business needs. The policy does not automatically change an employee's contractual work location, compensation, statutory obligations or reporting line. Employees should check their offer letter and any approved location arrangement if they are unsure whether a particular work location is permitted.
+
+The default office days are Tuesday, Wednesday and Thursday, but a team lead may set a different pattern when customer coverage, release work or cross-location collaboration requires it. Changes should be communicated with reasonable notice and recorded in the team calendar or PeopleDesk. A manager should avoid changing an employee's schedule unpredictably unless there is a genuine operational need. If a change creates a significant personal or accessibility issue, the employee should discuss it with the manager and People Operations.
+
+Hybrid work is based on trust and clear outcomes. Employees are expected to remain reachable during core collaboration hours, complete agreed work and attend scheduled meetings. Managers should assess performance based on responsibilities and outcomes rather than using online presence as the only measure of contribution. Employees should communicate early when a home network, power outage or other issue affects availability.
+
+
+2. Eligibility and approval process
+-----------------------------------
+
+Employees must complete 60 days of service before requesting a recurring hybrid schedule. The employee should submit the proposed days through PeopleDesk by the 20th of the preceding month. The request should identify the preferred remote days, work location, any recurring customer commitments and the proposed start date. The manager reviews the request against role requirements, team coverage, training needs and any planned release or customer activity.
+
+The manager records the agreed schedule in PeopleDesk and confirms any team-specific expectations in writing. An informal conversation or calendar entry alone does not replace the formal approval record. If a request is declined or modified, the manager should explain the operational reason and, where possible, discuss an alternative arrangement. People Operations can review questions about consistent application or requests that may involve an accommodation.
+
+A new employee may be asked to attend the office more frequently during initial training, equipment setup or customer onboarding. This should be explained as part of the first-week plan and reviewed once the employee can perform the relevant tasks independently. The manager should not assume that every new employee has the same training needs; role, location and prior experience may affect the appropriate arrangement.
+
+Temporary remote work outside the employee's approved location may require additional approval because of tax, employment, information security or customer-contract considerations. Employees must not work from another country or a materially different long-term location without written approval from People Operations and the relevant business leader. A short personal trip does not automatically authorise work from the destination.
+
+
+3. Availability, communication and meetings
+-------------------------------------------
+
+Employees must be reachable during core collaboration hours from 11:00 a.m. to 4:00 p.m. IST, unless their approved schedule or customer commitments specify otherwise. Calendar status should accurately reflect focus time, leave, customer meetings and periods when the employee is unavailable. Team members should use the agreed communication channel for urgent issues and should not assume that an unanswered chat message has been seen. For urgent customer or production matters, follow the team's documented escalation process.
+
+Meetings should have a clear purpose, an agenda where practical and the right participants. Managers should consider whether an update can be shared asynchronously rather than scheduling a meeting across multiple locations. When an in-person meeting is important, the organiser should provide reasonable notice and include remote participants in a way that allows them to contribute. Decisions and action items should be recorded in the team's approved workspace.
+
+Employees working remotely should keep their work phone or approved collaboration application available during their agreed hours. They are not expected to remain continuously active outside working hours unless their role includes an approved on-call arrangement. Managers should respect leave and non-working time and should avoid creating an expectation that employees must respond immediately to routine messages in the evening or on weekends.
+
+If an employee experiences a power or internet outage, they should notify the manager as soon as reasonably possible and agree on a practical alternative, such as relocating to an approved office or rescheduling work. Employees should not connect to an untrusted network or use a personal device to access restricted information merely to remain online. Repeated service problems should be discussed so that the employee and IT can identify a safe and reliable solution.
+
+
+4. Home workspace and expenses
+------------------------------
+
+Employees are responsible for maintaining a reasonably safe and private workspace when working remotely. The workspace should support focused work, protect company information from being viewed by household members or visitors and allow the employee to participate in calls without avoidable disclosure. Employees should take reasonable ergonomic precautions, including suitable seating, screen height and breaks. If an employee needs an adjustment, they should contact People Operations to discuss available support.
+
+A one-time ergonomic allowance of ₹3,000 is available after 90 days of service, subject to submission of valid receipts and manager approval. The allowance is intended for eligible ergonomic items and is not a recurring monthly payment. The employee should check the current expense process before making a purchase because not every item or expense category will qualify. The allowance is administered according to the applicable payroll and tax rules.
+
+Monthly home-internet reimbursement is not provided under this policy. Employees should maintain a reliable connection suitable for their role and notify the manager if service issues materially affect work. Any exceptional equipment or connectivity support must be approved in writing by the department head and People Operations before the expense is incurred. Employees should not assume that an informal promise will be reimbursed.
+
+Company equipment remains company property and must be protected during remote work. Employees should not allow family members or visitors to use a company laptop, even for a brief task. Equipment should be stored securely when not in use and should not be left unattended in public places. Loss, theft or damage must be reported promptly through the IT service desk and, where relevant, the Information Security incident process.
+
+
+5. Information security and confidentiality
+-------------------------------------------
+
+Company data must be accessed through approved devices and applications. Employees must use the company VPN on untrusted networks and keep device encryption, endpoint protection and operating-system updates enabled. Do not use public USB charging stations for company devices. Personal storage devices must not be connected unless IT has approved them. Remote work does not reduce the employee's responsibility to follow the IT Security Guidelines or customer-specific confidentiality requirements.
+
+Employees should position screens so that confidential information cannot be viewed by people nearby. Use a headset for calls involving customer or employee information and avoid discussing sensitive matters in public spaces. Paper records should not be printed at home unless the manager and data owner have approved the need and the employee can store and dispose of the material securely. Confidential documents should not be sent to personal email or saved in personal cloud storage.
+
+When sharing a screen, close unrelated windows and verify that the intended participants are present. Meeting recordings and transcripts should be created only when permitted and stored in the approved team location. Employees should be careful when using AI-enabled meeting assistants or browser extensions because these tools may transmit meeting content to external services. Use only tools that have been approved for the relevant data classification.
+
+A suspected disclosure, lost device, unexpected sign-in prompt or other security event must be reported within 30 minutes of discovery through the official security channel. Employees should preserve relevant evidence and follow the response team's instructions. Do not attempt to conceal an accidental disclosure or independently contact a customer about a potential incident unless authorised. Prompt reporting helps the company assess impact and take appropriate containment steps.
+
+
+6. Exceptions, review and example arrangement
+---------------------------------------------
+
+Exceptions may be considered for caregiving, temporary relocation, business continuity, accessibility or other circumstances. The employee should explain the requested arrangement and its expected duration to the manager. The manager consults People Operations and, where necessary, the department head. An approved exception should identify the schedule, location, review date and any conditions. An exception is not permanent unless the approval expressly states that it is ongoing.
+
+Managers review hybrid arrangements every six months and when role responsibilities materially change. The review should consider service coverage, collaboration, performance outcomes, employee feedback and information security. If an arrangement is no longer workable, the manager should discuss the reason and a reasonable transition period with the employee. People Operations should be involved where the change may affect a contractual location or an approved accommodation.
+
+Example: on 3 November 2026, Aditi Rao requested remote work on Mondays and Fridays beginning 1 December. Her manager, Rohan Mehta, approved the arrangement on 5 November, subject to the Product team's release calendar. The agreed schedule was recorded in PeopleDesk and would be reviewed after six months. If a critical release activity required additional office attendance, the manager would discuss the dates with Aditi and update the schedule rather than relying on an informal assumption.
+
+People Operations owns this policy and reviews it at least once each year. The next scheduled review is 1 December 2027. Questions should be sent to peopleops@novatech.example. The current version is maintained in the employee portal; printed or downloaded copies may become outdated. Nothing in this policy removes any right or obligation that applies under law or an employee's signed employment terms.
+
