@@ -1,0 +1,39 @@
+NOVATECH SOLUTIONS PVT. LTD.
+DATA HANDLING AND SECURITY INCIDENT RESPONSE QUICK GUIDE
+Document ID: SEC-GDE-005 | Version 1.1 | Updated: 12 August 2026
+Owner: Information Security
+
+A. INFORMATION CLASSIFICATION
+Public: Information approved for unrestricted external publication, such as public product brochures.
+Internal: Routine company information intended for employees and approved contractors.
+Confidential: Business plans, non-public customer information, employee records and internal financial or operational reports.
+Restricted: Highly sensitive information such as authentication secrets, regulated personal data, security keys and specially protected customer records.
+
+B. HOW TO HANDLE COMPANY INFORMATION
+Use only company-approved storage and collaboration tools. Share documents with named recipients who have a business need. Check recipient addresses before sending attachments. Use access-controlled links rather than public links. Do not upload Confidential or Restricted material to personal cloud storage, personal email or public generative-AI services. Do not photograph screens containing sensitive information in public areas.
+
+C. CUSTOMER AND EMPLOYEE DATA
+Access customer and employee data only when required for assigned work. Do not browse records out of curiosity. Export only the minimum information needed. Store approved exports in the designated secure folder and delete them when the business purpose ends, subject to retention rules. If a customer contract imposes stricter controls, follow the stricter requirement.
+
+D. SECURITY INCIDENT EXAMPLES
+Examples include: clicking a suspicious link and entering credentials; approving an MFA prompt that you did not initiate; sending an employee spreadsheet to the wrong recipient; losing a company laptop; finding an unknown application on a company device; or noticing an account login from an unfamiliar location.
+
+E. REPORTING AND RESPONSE
+1. Report immediately to security@novatech.example and copy ithelp@novatech.example for device or account issues.
+2. Include what happened, when it happened, which system or file was involved, and any steps already taken.
+3. Do not delete evidence, forward suspicious attachments to colleagues, or conduct your own investigation.
+4. Follow instructions from the incident owner. The security team may disable accounts, revoke sessions, isolate devices, preserve logs and contact affected system owners.
+5. If personal or customer data may have been exposed, the Privacy and Legal teams assess notification duties and contractual requirements.
+6. The incident owner records the timeline, impact, containment actions, recovery and lessons learned.
+
+F. BACKUP AND RECOVERY OVERVIEW
+Department file shares are backed up nightly, with a target recovery point of 24 hours. Core production databases are backed up at least every 4 hours using encrypted backup storage. Recovery objectives vary by system and are documented in each service recovery plan. Employees should store important work in approved repositories and confirm that critical project folders are included in the relevant backup scope.
+
+G. CONTACTS AND ESCALATION
+Information Security Lead: Sameer Joshi
+Security incident mailbox: security@novatech.example
+IT Service Desk: ithelp@novatech.example
+People Operations: peopleops@novatech.example
+For a suspected active compromise, use the security incident mailbox and the IT Service Desk immediately. Do not wait for the next business-day meeting.
+
+This fictional guide is designed for sample enterprise RAG testing. It does not contain real employee or customer data.

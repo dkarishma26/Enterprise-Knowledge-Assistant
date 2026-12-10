@@ -1,0 +1,39 @@
+NOVATECH SOLUTIONS PVT. LTD.
+INFORMATION TECHNOLOGY AND SECURITY GUIDELINES
+Document ID: SEC-POL-003 | Version 2.0 | Effective: 1 June 2026
+Owner: Information Security | Classification: Internal
+
+1. PURPOSE
+These guidelines explain the minimum security controls required when employees use NovaTech systems, devices, networks and information. They apply to employees, interns, approved contractors and anyone granted access to company resources.
+
+2. PASSWORD REQUIREMENTS
+Passwords must contain at least 14 characters and should be unique to NovaTech accounts. Passphrases are encouraged. Passwords must not be reused across personal and company services, written on visible notes, or shared with colleagues, managers or IT staff. Password managers approved by IT may be used. Employees must change a password immediately if they suspect it has been exposed. Routine forced password changes are not required unless a system or risk assessment requires them.
+
+3. MULTI-FACTOR AUTHENTICATION
+Multi-factor authentication (MFA) is mandatory for company email, VPN, cloud consoles, source-code repositories and HR systems. Employees should register an approved authenticator app or hardware security key. Push prompts must never be approved if the employee did not initiate the sign-in. Repeated unexpected prompts must be reported to the Service Desk and Information Security.
+
+4. DEVICE AND USB RULES
+Only company-managed devices may access restricted company data. Employees must enable screen lock, keep operating systems and endpoint protection updated, and avoid disabling security controls. Personal USB drives and unapproved removable storage devices are prohibited on company-managed systems. Business files must be stored in approved company repositories, not personal cloud drives.
+
+5. CONFIDENTIAL INFORMATION
+Employees must classify information as Public, Internal, Confidential or Restricted according to the Information Classification Standard. Confidential and Restricted documents may only be shared with authorized recipients using approved company systems. Do not forward company documents to personal email, upload them to public AI tools, or share them externally without written approval from the document owner and Information Security. Customer data must be handled according to the customer contract and applicable law.
+
+6. LOST OR STOLEN LAPTOP
+If a company laptop or phone is lost or stolen, notify the IT Service Desk at ithelp@novatech.example and Information Security at security@novatech.example immediately. If safe to do so, provide the asset tag, last known location, time noticed and a callback number. Do not attempt to recover a stolen device personally. IT may remotely lock or wipe a managed device after confirming the incident.
+
+7. SECURITY INCIDENT REPORTING
+Report suspected phishing, malware, accidental disclosure, unauthorized access, lost devices or unusual account activity immediately to security@novatech.example. Do not delete suspicious messages or investigate malware yourself. Preserve relevant details and follow instructions from the incident-response team. The security team acknowledges urgent reports as soon as possible and assigns an incident owner.
+
+8. BACKUPS AND DATA STORAGE
+Business-critical work must be stored in approved repositories that are covered by company backup controls. Department file shares are backed up nightly, with a target recovery point of 24 hours. Core production databases use encrypted backups at least every 4 hours, subject to system-specific recovery plans. Employees must not rely on local desktop folders as the only copy of important work.
+
+9. REMOTE ACCESS
+Use the company VPN when accessing internal systems from an untrusted network. Avoid public Wi-Fi for sensitive work; if unavoidable, connect through the VPN and do not access Restricted data in public spaces. Lock the screen whenever leaving the device unattended.
+
+10. CONTACTS
+IT Service Desk: ithelp@novatech.example
+Information Security: security@novatech.example
+Information Security Lead: Sameer Joshi
+Policy review: every 12 months or after a material security incident.
+
+This is a fictional sample policy created for RAG testing. It is not legal or security advice.
