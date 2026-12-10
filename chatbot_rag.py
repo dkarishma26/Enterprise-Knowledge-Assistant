@@ -173,6 +173,15 @@ def load_existing_files():
         print(filename, status)
         file.close()
 
+def get_documents():
+    result = collection.get(include=["metadatas"])
+    documents = []
+    for metadata in result["metadatas"]:
+        filename = metadata["doc_id"]
+        if filename not in documents:
+            documents.append(filename)
+    return documents
+
 
 if __name__ == "__main__":
     load_existing_files()
