@@ -1,0 +1,38 @@
+# Frontend
+streamlit
+
+# Backend and API
+fastapi
+uvicorn
+requests
+python-multipart
+python-dotenv
+pydantic
+
+# Data Processing
+pandas
+numpy
+
+# Database
+mysql-connector-python
+
+# RAG and Vector Database
+chromadb
+sentence-transformers
+
+# Document Processing
+pypdf
+python-docx
+
+# Environment Variables
+python-dotenv
+
+# Machine Learning and NLP
+scikit-learn
+torch
+transformers
+
+# LangChain
+langchain
+langchain-community
+langchain-text-splitters
